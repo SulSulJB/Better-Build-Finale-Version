@@ -360,15 +360,34 @@ public partial class PlacementTools
 		return size;
 	}
 
+	// The support's own model is never drawn, the way the game's bunk beds hide their
+	// container: what sits in its slots stays drawn. A support drawn as an empty Sim model
+	// upset shader mods that replace the water (the ocean vanished, its reflection in the
+	// sky). Set again after every model build, in case a build clears it.
+	internal static void HideSupportModel(ObjectGuid id)
+	{
+		try { if (id.IsValid) World.ObjectSetDoNotDrawModel(id, true); }
+		catch (ResetException) { throw; }
+		catch (Exception e) { Log("TAILLE support non masque: " + e.Message); }
+	}
+
 	private static SimBuilder CreateContinuousBuilder()
 	{
 		SimBuilder builder = new SimBuilder();
 		try
 		{
+			// Set up as the game sets up the builders of the Sims it dresses in the world
+			// (compressed, a texture size, a skin tone): the textures of a bare builder were
+			// made the way only Create-a-Sim makes them, and shader mods that replace the
+			// water lost it at that moment. Small textures: the support is never seen.
+			builder.Clear();
 			builder.Age = CASAgeGenderFlags.Adult;
 			builder.Gender = CASAgeGenderFlags.Male;
 			builder.Species = CASAgeGenderFlags.Human;
-			builder.UseCompression = false;
+			builder.UseCompression = true;
+			builder.TextureSize = 256u;
+			builder.SkinTone = new ResourceKey((ulong)CASSkinTones.HumanSkinTone, 0x0354796Au, 0u);
+			builder.SkinToneIndex = 0.5f;
 			builder.CacheAtlases = false;
 			builder.WaitForTextures = false;
 			builder.BuildModel(0);
@@ -441,6 +460,7 @@ public partial class PlacementTools
 		World.ObjectSetOpacity(carrier.ObjectId, 1f, 0f);
 		Animation.ForceAnimation(carrier.ObjectId, true);
 		carrier.continuousBuilder.AttachToSceneObject(carrier.ObjectId);
+		HideSupportModel(carrier.ObjectId);
 		carrier.continuousClient = StateMachineClient.Acquire(carrier.ObjectId, "cas", AnimationPriority.kAPDefault, false);
 		if (carrier.continuousClient == null) throw new InvalidOperationException("controleur CAS absent");
 		carrier.continuousClient.SetActor("x", carrier);
@@ -458,6 +478,7 @@ public partial class PlacementTools
 		if (!carrier.continuousBuilder.SetFacialBlend(blend, 0.125f)) throw new InvalidOperationException("FACE racine absente");
 		SetContinuousRootOffset(carrier, new Vector3(0.125f, -0.25f, 0.375f));
 		carrier.continuousBuilder.BuildModel(0);
+		HideSupportModel(carrier.ObjectId);
 		// GetBoneDelta reads a cached buffer (+0x214 in the native builder).
 		// ApplyBoneDeltas recomputes it; BuildModel alone can leave old zeros.
 		// No user object is attached yet, so this validation changes only the
@@ -523,6 +544,7 @@ public partial class PlacementTools
 		// Scale and centre compensation belong to ONE animated ROOT update.
 		// No rigid world move races the delayed CAS/render animation anymore.
 		carrier.continuousBuilder.BuildModel(0);
+		HideSupportModel(carrier.ObjectId);
 		carrier.continuousBuilder.ApplyBoneDeltas();
 		carrier.continuousSize = size;
 		carrier.continuousOffset = rootOffset;

@@ -17,6 +17,7 @@ Current version: **V4.1**.
 - Smaller margins around the catalog.
 - Buy mode's family inventory has the catalog's two rows and its large thumbnails, with the count on the thumbnail's corner (the Sims' inventories in Live mode stay the game's).
 - Terrain paints: the shortcuts' and the manipulation mode's buttons sit in the toolbar's row.
+- Shader and lighting mods that replace the water (Apex, the D3DShaderReplacer ones) keep their water when an object is resized: the invisible support is now made the way the game makes the Sims it dresses in the world, and it is never drawn.
 - A lot saved to the Library (or exported with its household, moved to the bin, or moved and turned in Edit Town) keeps its resized and freely hung wall objects in place. Their sizes do not travel with the lot: there they are at their normal size.
 
 ## What it does
@@ -199,6 +200,7 @@ Version actuelle : **V4.1**.
 - Marges plus petites autour du catalogue.
 - L'inventaire de la famille du mode Achat a les deux rangées et les grandes vignettes du catalogue, avec le nombre sur le coin de la vignette (les inventaires des Sims en mode Vivre restent ceux du jeu).
 - Peinture de terrain : les boutons des raccourcis et du mode manipulation sont dans la rangée de la barre.
+- Les mods de shaders et d'éclairage qui remplacent l'eau (Apex, ceux de D3DShaderReplacer) gardent leur eau quand un objet est agrandi : le support invisible est maintenant fabriqué comme le jeu fabrique les Sims qu'il habille dans le monde, et il n'est jamais dessiné.
 - Un terrain enregistré dans la bibliothèque (ou exporté avec sa famille, rangé, ou déplacé et tourné dans Modifier la ville) garde ses objets redimensionnés et ses objets muraux placés librement à leur place. Leur taille ne suit pas le terrain : ils y sont à leur taille normale.
 
 **Ce que fait le mod**

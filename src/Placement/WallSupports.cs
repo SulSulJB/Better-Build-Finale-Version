@@ -188,6 +188,7 @@ public partial class PlacementTools
 		World.ObjectSetOpacity(support.ObjectId, 1f, 0f);
 		Animation.ForceAnimation(support.ObjectId, true);
 		support.wallBuilder.AttachToSceneObject(support.ObjectId);
+		HideSupportModel(support.ObjectId);
 		support.wallClient = StateMachineClient.Acquire(support.ObjectId, "cas", AnimationPriority.kAPDefault, false);
 		if (support.wallClient == null) throw new InvalidOperationException("controleur CAS absent");
 		support.wallClient.SetActor("x", support);
@@ -208,6 +209,7 @@ public partial class PlacementTools
 			|| !builder.SetFacialBlend(new ResourceKey(0xD89F455343414C0BUL, 0x0358B08Au, 0u), offset.z))
 			throw new InvalidOperationException("FACE racine non chargee");
 		builder.BuildModel(0);
+		HideSupportModel(support.ObjectId);
 		builder.ApplyBoneDeltas();
 		// What the root really moves (a blend may be held within a range).
 		Vector3 p = Vector3.Origin, scale = Vector3.Origin;
@@ -612,6 +614,7 @@ public partial class PlacementTools
 		SimBuilder builder = carrier.continuousBuilder;
 		SetContinuousRootOffset(carrier, lowered);
 		builder.BuildModel(0);
+		HideSupportModel(carrier.ObjectId);
 		builder.ApplyBoneDeltas();
 		// Nothing else changed it while it was built (moved, resized, taken): else its own
 		// offset back on its model, and looked at again later.
@@ -623,6 +626,7 @@ public partial class PlacementTools
 			{
 				SetContinuousRootOffset(carrier, carrier.continuousOffset);
 				builder.BuildModel(0);
+				HideSupportModel(carrier.ObjectId);
 				builder.ApplyBoneDeltas();
 			}
 			Log("TAILLE murale " + N(obj) + ": abandon (change pendant la preparation)");
@@ -653,6 +657,7 @@ public partial class PlacementTools
 			{
 				SetContinuousRootOffset(carrier, offset);
 				builder.BuildModel(0);
+				HideSupportModel(carrier.ObjectId);
 				builder.ApplyBoneDeltas();
 			}
 			catch (Exception rollback) { Log("TAILLE murale modele: " + rollback.Message); }
