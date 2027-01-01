@@ -173,6 +173,10 @@ The game ships a reduced `mscorlib`: `System.IO.File`, `Directory`, `Path` and `
 - Tiny UI Fix is made by just-harry: Better Build follows its scale.
 - The Sims 3, its layouts and its names are Electronic Arts'. `resources/layouts/ea` and `resources/layouts/reference` hold copies of the game's layouts, edited by Better Build, used by the generator scripts only (never packaged).
 
+## License
+
+All rights reserved: see [LICENSE](LICENSE). You may download the released package, play with it and read this code to learn from it. Copying, changing and sharing, re-uploading, or using any part of it in another project needs SulSulJB's written permission.
+
 ## AI assistance
 
 This mod is AI-assisted. SulSulJB (Jojobou) designs, directs and tests it in game; SulSulJB also decompiled the game's DLLs to study how the game works, and set up the Visual Studio project. Claude, an AI assistant made by Anthropic, helped write the script and its fixes, along with much of the layouts and tools.
@@ -219,5 +223,7 @@ Version actuelle : **V4.1**.
 **Tiny UI Fix** (mod qui agrandit l'interface) : Better Build suit son échelle. Tiny UI Fix fait des copies agrandies des layouts des mods installés au moment où son script est lancé : relancez son script après avoir installé ou mis à jour Better Build, et après tout changement dans les mods installés.
 
 **Signaler un bug** : décrivez ce que vous avez fait, indiquez la version du jeu et du mod, et joignez les derniers fichiers `BetterBuild_Log_...xml` de votre dossier de documents Les Sims 3, s'il y en a (ils ne sont écrits que si quelque chose ne va pas).
+
+**Licence** : tous droits réservés (voir [LICENSE](LICENSE)). Vous pouvez télécharger le package, y jouer et lire ce code pour apprendre. Le copier, le modifier pour le partager, le republier ou en reprendre une partie dans un autre projet demande l'autorisation écrite de SulSulJB.
 
 **Assistance par IA** : ce mod est réalisé avec l'aide d'une IA. SulSulJB (Jojobou) le conçoit, le dirige et le teste en jeu ; SulSulJB a aussi décompilé les DLL du jeu pour comprendre son fonctionnement, et monté le projet Visual Studio. Claude, un assistant IA d'Anthropic, a aidé à écrire le script et ses corrections, ainsi qu'une grande partie des layouts et des outils.
