@@ -1,0 +1,8 @@
+#define BetterBuildCopyHeight 0x4C415354
+#define BetterBuildResize 0x5343414C
+#define BetterBuildShrink 0x53435A2D
+#define BetterBuildGrow 0x53435A2B
+control a = BetterBuildCopyHeight
+0xE2 = BetterBuildResize
+0xDB = BetterBuildShrink
+0xDD = BetterBuildGrow

@@ -1,0 +1,71 @@
+{
+  "English": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Placement shortcuts\nClick: turn on or off.\nRight click: keys guide."
+  },
+  "ChineseSimplified": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "放置快捷键\n单击：开启或关闭。\n右键单击：按键指南。"
+  },
+  "ChineseTraditional": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "放置快捷鍵\n按一下：開啟或關閉。\n按右鍵：按鍵指南。"
+  },
+  "Czech": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Klávesové zkratky umísťování\nKliknutí: zapnout nebo vypnout.\nPravé tlačítko: průvodce klávesami."
+  },
+  "Danish": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Genveje til placering\nKlik: slå til eller fra.\nHøjreklik: tastguide."
+  },
+  "Dutch": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Sneltoetsen voor plaatsen\nKlik: aan of uit.\nRechtsklik: toetsengids."
+  },
+  "Finnish": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Sijoittamisen pikanäppäimet\nNapsautus: päälle tai pois.\nOikea napsautus: näppäinopas."
+  },
+  "French": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Raccourcis de placement\nClic : activer ou éteindre.\nClic droit : guide des touches."
+  },
+  "German": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Platzierungs-Kurzbefehle\nKlick: ein- oder ausschalten.\nRechtsklick: Tastenübersicht."
+  },
+  "Greek": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Συντομεύσεις τοποθέτησης\nΚλικ: ενεργοποίηση ή απενεργοποίηση.\nΔεξί κλικ: οδηγός πλήκτρων."
+  },
+  "Hungarian": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Elhelyezési gyorsbillentyűk\nKattintás: be- vagy kikapcsolás.\nJobb kattintás: billentyűsúgó."
+  },
+  "Italian": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Scorciatoie di posizionamento\nClic: attivare o disattivare.\nClic destro: guida ai tasti."
+  },
+  "Japanese": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "配置ショートカット\nクリック：オン／オフ。\n右クリック：キーガイド。"
+  },
+  "Korean": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "배치 단축키\n클릭: 켜기 또는 끄기.\n오른쪽 클릭: 키 안내."
+  },
+  "Norwegian": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Snarveier for plassering\nKlikk: slå på eller av.\nHøyreklikk: tastguide."
+  },
+  "Polish": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Skróty umieszczania\nKliknięcie: włącz lub wyłącz.\nPrawy przycisk: przewodnik po klawiszach."
+  },
+  "PortuguesePortugal": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Atalhos de colocação\nClique: ligar ou desligar.\nClique direito: guia de teclas."
+  },
+  "PortugueseBrazil": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Atalhos de posicionamento\nClique: ligar ou desligar.\nClique direito: guia de teclas."
+  },
+  "Russian": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Горячие клавиши размещения\nЩелчок: включить или выключить.\nПравая кнопка: справка по клавишам."
+  },
+  "Spanish": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Atajos de colocación\nClic: activar o desactivar.\nClic derecho: guía de teclas."
+  },
+  "SpanishMexico": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Atajos de colocación\nClic: activar o desactivar.\nClic derecho: guía de teclas."
+  },
+  "Swedish": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "Genvägar för placering\nKlick: slå på eller av.\nHögerklick: tangentguide."
+  },
+  "Thai": {
+    "Jojobou/BetterBuild/PlacementShortcuts:Tooltip": "ปุ่มลัดการวาง\nคลิก: เปิดหรือปิด\nคลิกขวา: คู่มือปุ่ม"
+  }
+}

@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graph class="Layout" type="Layout">
+  <object cls="Sims3IconButton" clsid="0x062569a8" id="0x00000001">
+    <prop name="WindowFlags" propid="0xeec1b000" type="uint32" value="0x0000200a" />
+    <prop name="ControlID" propid="0xeec1b001" type="uint32" value="0x0BC5A160" />
+    <prop name="CommandID" propid="0xeec1b002" type="uint32" value="0" />
+    <prop name="Area" propid="0xeec1b005" type="rectf" value="113,13,137,37" />
+    <prop name="Caption" propid="0xeec1b00a" type="string" value="" />
+    <prop name="FillColor" propid="0xeec1b006" type="uint32" value="0x00000000" />
+    <prop name="ShadeColor" propid="0xeec1b004" type="uint32" value="0xffffffff" />
+    <prop name="TextFont" propid="0xeec1b00e" type="uint32" value="0" />
+    <prop name="TooltipText" propid="0xeec1b00f" type="string" value="" />
+    <prop name="SoundGroup" propid="0xeec1b010" type="uint32" value="2" />
+    <prop name="Comment" propid="Comment" type="string" value="Better CASt - Retour accueil" />
+    <prop name="ButtonFlags" propid="0xeec1d002" type="uint32" value="0x00000000" />
+    <prop name="ButtonStateFlags" propid="0xeec1d001" type="uint32" value="0x00000000" />
+    <prop name="ButtonDrawable" propid="0xeec1b007" type="object">
+      <object cls="IconButtonMultiDrawable" clsid="0xb03c197f">
+        <prop name="Drawables" propid="0x0f3ac75f" type="object" count="3">
+          <value type="object" />
+          <object cls="IconDrawable" clsid="0xbf7bfe30">
+            <prop name="Image" propid="0x4f3c4a26" type="image" key="2f7d0004:00000000:68c738ee609e0de3" />
+            <prop name="AlignmentHorizontal" propid="0x4f3c4a29" type="uint32" value="3" />
+            <prop name="AlignmentVertical" propid="0x4f3c4a28" type="uint32" value="3" />
+            <prop name="ImageDrawableFlags" propid="0x4f3c4a27" type="uint32" value="0x00000003" />
+            <prop name="Scale" propid="0x4f3c4a2a" type="float" value="1" />
+            <prop name="StateColors" propid="0x4f3c4a2b" type="uint32" count="8">
+              <value>0xff203d80</value>
+              <value>0xff9d9d9d</value>
+              <value>0xff4267b6</value>
+              <value>0xff193066</value>
+              <value>0xff203d80</value>
+              <value>0xff9d9d9d</value>
+              <value>0xff4267b6</value>
+              <value>0xff193066</value>
+            </prop>
+          </object>
+          <value type="object" />
+        </prop>
+      </object>
+    </prop>
+    <prop name="Alignment" propid="0xeec1d004" type="uint32" value="1" />
+    <prop name="CaptionBorder" propid="0xeec1d006" type="struct">
+      <struct cls="Borders" clsid="Borders">
+        <prop name="Left" propid="1" type="float" value="1" />
+        <prop name="Top" propid="2" type="float" value="1" />
+        <prop name="Right" propid="3" type="float" value="1" />
+        <prop name="Bottom" propid="4" type="float" value="1" />
+      </struct>
+    </prop>
+    <prop name="CaptionOffset" propid="0xeec1d00a" type="pointf" value="1,1" />
+    <prop name="CaptionColors" propid="0xeec1d00b" type="uint32" count="8">
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+      <value>0xff000000</value>
+    </prop>
+    <prop name="CaptionHAlign" propid="0xeec1d00c" type="uint32" value="1" />
+    <prop name="CaptionVAlign" propid="0xeec1d00d" type="uint32" value="1" />
+    <prop name="CaptionWrap" propid="0xeec1d00e" type="uint32" value="0" />
+    <prop name="CaptionOverflow" propid="0xeec1d00f" type="uint32" value="3" />
+    <prop name="ButtonType" propid="0xeec1d003" type="uint32" value="1" />
+    <prop name="ButtonGroupID" propid="0xeec1d005" type="uint32" value="0" />
+  </object>
+</graph>

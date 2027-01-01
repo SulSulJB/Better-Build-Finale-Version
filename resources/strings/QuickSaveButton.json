@@ -1,0 +1,71 @@
+{
+  "English": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "The name window could not be opened. Saved as:"
+  },
+  "ChineseSimplified": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "无法打开名称窗口。已另存为："
+  },
+  "ChineseTraditional": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "無法開啟名稱視窗。已另存為："
+  },
+  "Czech": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Okno pro název se nepodařilo otevřít. Uloženo jako:"
+  },
+  "Danish": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Navnevinduet kunne ikke åbnes. Gemt som:"
+  },
+  "Dutch": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Het naamvenster kon niet worden geopend. Opgeslagen als:"
+  },
+  "Finnish": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Nimi-ikkunaa ei voitu avata. Tallennettu nimellä:"
+  },
+  "French": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "La fenêtre du nom n'a pas pu s'ouvrir. Enregistré sous :"
+  },
+  "German": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Das Namensfenster konnte nicht geöffnet werden. Gespeichert als:"
+  },
+  "Greek": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Το παράθυρο ονόματος δεν άνοιξε. Αποθηκεύτηκε ως:"
+  },
+  "Hungarian": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "A névablakot nem sikerült megnyitni. Mentve mint:"
+  },
+  "Italian": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Impossibile aprire la finestra del nome. Salvato come:"
+  },
+  "Japanese": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "名前ウィンドウを開けませんでした。次の名前で保存しました："
+  },
+  "Korean": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "이름 창을 열 수 없습니다. 다음 이름으로 저장됨:"
+  },
+  "Norwegian": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Navnevinduet kunne ikke åpnes. Lagret som:"
+  },
+  "Polish": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Nie udało się otworzyć okna nazwy. Zapisano jako:"
+  },
+  "PortuguesePortugal": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Não foi possível abrir a janela do nome. Guardado como:"
+  },
+  "PortugueseBrazil": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Não foi possível abrir a janela do nome. Salvo como:"
+  },
+  "Russian": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Не удалось открыть окно имени. Сохранено как:"
+  },
+  "Spanish": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "No se pudo abrir la ventana del nombre. Guardado como:"
+  },
+  "SpanishMexico": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "No se pudo abrir la ventana del nombre. Guardado como:"
+  },
+  "Swedish": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "Namnfönstret kunde inte öppnas. Sparat som:"
+  },
+  "Thai": {
+    "Jojobou/BetterBuild/QuickSaveButton:SaveAsAuto": "ไม่สามารถเปิดหน้าต่างชื่อได้ บันทึกเป็น:"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "English": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: an older copy of its placement module is loaded. Remove the other Better Build files from your Mods folder and keep only the latest one."
+  },
+  "ChineseSimplified": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build：加载了旧版的摆放模块。请从 Mods 文件夹中删除其他 Better Build 文件，只保留最新的一个。"
+  },
+  "ChineseTraditional": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build：載入了舊版的擺放模組。請從 Mods 資料夾中刪除其他 Better Build 檔案，只保留最新的一個。"
+  },
+  "Czech": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: je načtena starší kopie jeho modulu pro umisťování. Odstraňte ostatní soubory Better Build ze složky Mods a ponechte jen ten nejnovější."
+  },
+  "Danish": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: en ældre kopi af dets placeringsmodul er indlæst. Fjern de andre Better Build-filer fra din Mods-mappe, og behold kun den nyeste."
+  },
+  "Dutch": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: een oudere kopie van de plaatsingsmodule is geladen. Verwijder de andere Better Build-bestanden uit je Mods-map en bewaar alleen het nieuwste."
+  },
+  "Finnish": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: sen sijoittelumoduulista on ladattu vanhempi kopio. Poista muut Better Build -tiedostot Mods-kansiosta ja säilytä vain uusin."
+  },
+  "French": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build : une ancienne copie de son module de placement est chargée. Supprimez les autres fichiers Better Build de votre dossier Mods et gardez seulement le plus récent."
+  },
+  "German": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: Eine ältere Kopie seines Platzierungsmoduls ist geladen. Entferne die anderen Better-Build-Dateien aus deinem Mods-Ordner und behalte nur die neueste."
+  },
+  "Greek": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: έχει φορτωθεί παλαιότερο αντίγραφο της μονάδας τοποθέτησης. Αφαιρέστε τα άλλα αρχεία Better Build από τον φάκελο Mods και κρατήστε μόνο το πιο πρόσφατο."
+  },
+  "Hungarian": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: az elhelyező modul egy régebbi példánya töltődött be. Távolítsd el a többi Better Build fájlt a Mods mappából, és csak a legújabbat tartsd meg."
+  },
+  "Italian": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: è caricata una copia più vecchia del suo modulo di posizionamento. Rimuovi gli altri file di Better Build dalla cartella Mods e tieni solo il più recente."
+  },
+  "Japanese": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build：古い配置モジュールが読み込まれています。Mods フォルダーから他の Better Build ファイルを削除し、最新のものだけを残してください。"
+  },
+  "Korean": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: 이전 버전의 배치 모듈이 로드되었습니다. Mods 폴더에서 다른 Better Build 파일을 삭제하고 최신 파일만 남겨 두세요."
+  },
+  "Norwegian": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: en eldre kopi av plasseringsmodulen er lastet inn. Fjern de andre Better Build-filene fra Mods-mappen, og behold bare den nyeste."
+  },
+  "Polish": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: wczytano starszą kopię modułu rozmieszczania. Usuń pozostałe pliki Better Build z folderu Mods i zostaw tylko najnowszy."
+  },
+  "PortuguesePortugal": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: está carregada uma cópia antiga do seu módulo de colocação. Remova os outros ficheiros Better Build da pasta Mods e mantenha apenas o mais recente."
+  },
+  "PortugueseBrazil": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: uma cópia antiga do seu módulo de posicionamento está carregada. Remova os outros arquivos do Better Build da pasta Mods e mantenha apenas o mais recente."
+  },
+  "Russian": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: загружена старая копия модуля размещения. Удалите остальные файлы Better Build из папки Mods и оставьте только самый новый."
+  },
+  "Spanish": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: se ha cargado una copia antigua de su módulo de colocación. Elimina los demás archivos de Better Build de tu carpeta Mods y conserva solo el más reciente."
+  },
+  "SpanishMexico": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: se cargó una copia antigua de su módulo de colocación. Elimina los demás archivos de Better Build de tu carpeta Mods y conserva solo el más reciente."
+  },
+  "Swedish": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: en äldre kopia av placeringsmodulen är inläst. Ta bort de andra Better Build-filerna från din Mods-mapp och behåll bara den senaste."
+  },
+  "Thai": {
+    "Jojobou/BetterBuild/Placement:OldModule": "Better Build: มีการโหลดโมดูลจัดวางรุ่นเก่า โปรดลบไฟล์ Better Build อื่น ๆ ออกจากโฟลเดอร์ Mods และเก็บไว้เฉพาะไฟล์ล่าสุด"
+  }
+}

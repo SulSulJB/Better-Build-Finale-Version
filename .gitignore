@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestBuild/
+src/References/
+*.package
+__pycache__/

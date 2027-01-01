@@ -1,0 +1,71 @@
+{
+ "English": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nCheck this option to automatically enable MoveObjects."
+ },
+ "ChineseSimplified": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\n勾选此选项可自动启用 MoveObjects。"
+ },
+ "ChineseTraditional": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\n勾選此選項可自動啟用 MoveObjects。"
+ },
+ "Czech": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nZaškrtnutím této možnosti automaticky zapnete MoveObjects."
+ },
+ "Danish": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nMarkér denne indstilling for automatisk at aktivere MoveObjects."
+ },
+ "Dutch": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nVink deze optie aan om MoveObjects automatisch in te schakelen."
+ },
+ "Finnish": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nValitse tämä asetus, jos haluat ottaa MoveObjects-toiminnon automaattisesti käyttöön."
+ },
+ "French": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nCochez cette option pour activer automatiquement MoveObjects."
+ },
+ "German": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nAktiviere diese Option, um MoveObjects automatisch einzuschalten."
+ },
+ "Greek": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nΕπιλέξτε αυτή την επιλογή για αυτόματη ενεργοποίηση του MoveObjects."
+ },
+ "Hungarian": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nJelöld be ezt a lehetőséget a MoveObjects automatikus engedélyezéséhez."
+ },
+ "Italian": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nSpunta questa opzione per attivare automaticamente MoveObjects."
+ },
+ "Japanese": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nこの項目を選択すると、MoveObjectsが自動的に有効になります。"
+ },
+ "Korean": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\n이 옵션을 선택하면 MoveObjects가 자동으로 활성화됩니다."
+ },
+ "Norwegian": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nMerk av her for å aktivere MoveObjects automatisk."
+ },
+ "Polish": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nZaznacz tę opcję, aby automatycznie włączać MoveObjects."
+ },
+ "PortuguesePortugal": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nSelecione esta opção para ativar automaticamente o MoveObjects."
+ },
+ "PortugueseBrazil": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nAtive esta opção para habilitar o MoveObjects automaticamente."
+ },
+ "Russian": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nВключите эту опцию для автоматического включения MoveObjects."
+ },
+ "Spanish": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nMarca esta opción para activar MoveObjects automáticamente."
+ },
+ "SpanishMexico": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nMarca esta opción para activar MoveObjects automáticamente."
+ },
+ "Swedish": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nMarkera detta alternativ för att aktivera MoveObjects automatiskt."
+ },
+ "Thai": {
+  "Jojobou/BetterBuild/MoveObjectsToggle:Tooltip": "MoveObjects\n\nเลือกตัวเลือกนี้เพื่อเปิดใช้งาน MoveObjects โดยอัตโนมัติ"
+ }
+}

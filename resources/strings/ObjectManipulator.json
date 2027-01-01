@@ -1,0 +1,232 @@
+{
+  "English": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Move objects with the mouse\nClick: turn on or off.\nRight click: handles guide.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Delete the object",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Move the object",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Rotate the object",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Straighten the object",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Cancel the changes",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Confirm the position",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Resize the object"
+  },
+  "ChineseSimplified": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "用鼠标移动物品\n单击：开启或关闭。\n右键单击：手柄指南。",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "删除物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "移动物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "旋转物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "摆正物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "取消更改",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "确认位置",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "调整物品大小"
+  },
+  "ChineseTraditional": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "用滑鼠移動物品\n按一下：開啟或關閉。\n按右鍵：控制柄指南。",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "刪除物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "移動物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "旋轉物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "擺正物品",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "取消變更",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "確認位置",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "調整物品大小"
+  },
+  "Czech": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Přesouvání předmětů myší\nKliknutí: zapnout nebo vypnout.\nPravé tlačítko: průvodce úchyty.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Smazat předmět",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Přesunout předmět",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Otočit předmět",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Narovnat předmět",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Zrušit změny",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Potvrdit umístění",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Změnit velikost předmětu"
+  },
+  "Danish": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Flyt genstande med musen\nKlik: slå til eller fra.\nHøjreklik: guide til håndtag.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Slet genstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Flyt genstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Drej genstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Ret genstanden op",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Annuller ændringerne",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Bekræft placeringen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Skift genstandens størrelse"
+  },
+  "Dutch": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Objecten met de muis verplaatsen\nKlik: aan of uit.\nRechtsklik: gids voor handgrepen.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Object verwijderen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Object verplaatsen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Object draaien",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Object rechtzetten",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Wijzigingen annuleren",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Positie bevestigen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Objectgrootte wijzigen"
+  },
+  "Finnish": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Siirrä esineitä hiirellä\nNapsautus: päälle tai pois.\nOikea napsautus: kahvaopas.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Poista esine",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Siirrä esinettä",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Kierrä esinettä",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Suorista esine",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Peru muutokset",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Vahvista sijainti",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Muuta esineen kokoa"
+  },
+  "French": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Manipuler les objets à la souris\nClic : activer ou éteindre.\nClic droit : guide des poignées.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Supprimer l'objet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Déplacer l'objet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Faire pivoter l'objet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Redresser l'objet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Annuler les changements",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Valider la position",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Changer la taille de l'objet"
+  },
+  "German": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Objekte mit der Maus bewegen\nKlick: ein- oder ausschalten.\nRechtsklick: Griffübersicht.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Objekt löschen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Objekt verschieben",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Objekt drehen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Objekt gerade ausrichten",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Änderungen verwerfen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Position bestätigen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Objektgröße ändern"
+  },
+  "Greek": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Μετακίνηση αντικειμένων με το ποντίκι\nΚλικ: ενεργοποίηση ή απενεργοποίηση.\nΔεξί κλικ: οδηγός λαβών.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Διαγραφή αντικειμένου",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Μετακίνηση αντικειμένου",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Περιστροφή αντικειμένου",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Ίσιωμα αντικειμένου",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Ακύρωση αλλαγών",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Επιβεβαίωση θέσης",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Αλλαγή μεγέθους αντικειμένου"
+  },
+  "Hungarian": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Tárgyak mozgatása egérrel\nKattintás: be- vagy kikapcsolás.\nJobb kattintás: fogantyúsúgó.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Tárgy törlése",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Tárgy mozgatása",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Tárgy forgatása",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Tárgy kiegyenesítése",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Változtatások elvetése",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Pozíció jóváhagyása",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Tárgy átméretezése"
+  },
+  "Italian": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Sposta gli oggetti con il mouse\nClic: attivare o disattivare.\nClic destro: guida alle maniglie.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Elimina l'oggetto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Sposta l'oggetto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Ruota l'oggetto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Raddrizza l'oggetto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Annulla le modifiche",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Conferma la posizione",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Ridimensiona l'oggetto"
+  },
+  "Japanese": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "マウスでオブジェクトを動かす\nクリック：オン／オフ。\n右クリック：ハンドルガイド。",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "オブジェクトを削除",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "オブジェクトを移動",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "オブジェクトを回転",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "オブジェクトをまっすぐにする",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "変更を取り消す",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "位置を確定",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "オブジェクトのサイズを変更"
+  },
+  "Korean": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "마우스로 오브젝트 이동\n클릭: 켜기 또는 끄기.\n오른쪽 클릭: 핸들 안내.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "물건 삭제",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "물건 이동",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "물건 회전",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "물건 똑바로 세우기",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "변경 취소",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "위치 확정",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "물건 크기 변경"
+  },
+  "Norwegian": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Flytt gjenstander med musen\nKlikk: slå på eller av.\nHøyreklikk: guide til håndtak.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Slett gjenstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Flytt gjenstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Roter gjenstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Rett opp gjenstanden",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Avbryt endringene",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Bekreft plasseringen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Endre størrelsen på gjenstanden"
+  },
+  "Polish": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Przesuwanie przedmiotów myszą\nKliknięcie: włącz lub wyłącz.\nPrawy przycisk: przewodnik po uchwytach.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Usuń przedmiot",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Przesuń przedmiot",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Obróć przedmiot",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Wyprostuj przedmiot",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Anuluj zmiany",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Zatwierdź pozycję",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Zmień rozmiar przedmiotu"
+  },
+  "PortuguesePortugal": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Mover objetos com o rato\nClique: ligar ou desligar.\nClique direito: guia das pegas.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Eliminar o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Mover o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Rodar o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Endireitar o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Cancelar as alterações",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Confirmar a posição",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Redimensionar o objeto"
+  },
+  "PortugueseBrazil": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Mover objetos com o mouse\nClique: ligar ou desligar.\nClique direito: guia das alças.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Excluir o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Mover o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Girar o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Endireitar o objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Cancelar as alterações",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Confirmar a posição",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Redimensionar o objeto"
+  },
+  "Russian": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Перемещение предметов мышью\nЩелчок: включить или выключить.\nПравая кнопка: справка по маркерам.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Удалить предмет",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Переместить предмет",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Повернуть предмет",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Выровнять предмет",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Отменить изменения",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Подтвердить положение",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Изменить размер предмета"
+  },
+  "Spanish": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Mover objetos con el ratón\nClic: activar o desactivar.\nClic derecho: guía de tiradores.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Eliminar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Mover el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Girar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Enderezar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Cancelar los cambios",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Confirmar la posición",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Cambiar el tamaño del objeto"
+  },
+  "SpanishMexico": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Mover objetos con el mouse\nClic: activar o desactivar.\nClic derecho: guía de controles.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Eliminar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Mover el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Girar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Enderezar el objeto",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Cancelar los cambios",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Confirmar la posición",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Cambiar el tamaño del objeto"
+  },
+  "Swedish": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "Flytta föremål med musen\nKlick: slå på eller av.\nHögerklick: guide till handtag.",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "Ta bort föremålet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "Flytta föremålet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "Rotera föremålet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "Räta upp föremålet",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "Ångra ändringarna",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "Bekräfta placeringen",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "Ändra föremålets storlek"
+  },
+  "Thai": {
+    "Jojobou/BetterBuild/ObjectManipulator:Tooltip": "ย้ายวัตถุด้วยเมาส์\nคลิก: เปิดหรือปิด\nคลิกขวา: คู่มือที่จับ",
+    "Jojobou/BetterBuild/ObjectManipulator:TipDelete": "ลบวัตถุ",
+    "Jojobou/BetterBuild/ObjectManipulator:TipMove": "ย้ายวัตถุ",
+    "Jojobou/BetterBuild/ObjectManipulator:TipTurn": "หมุนวัตถุ",
+    "Jojobou/BetterBuild/ObjectManipulator:TipStraighten": "ตั้งวัตถุให้ตรง",
+    "Jojobou/BetterBuild/ObjectManipulator:TipCancel": "ยกเลิกการเปลี่ยนแปลง",
+    "Jojobou/BetterBuild/ObjectManipulator:TipOk": "ยืนยันตำแหน่ง",
+    "Jojobou/BetterBuild/ObjectManipulator:TipSize": "ปรับขนาดวัตถุ"
+  }
+}

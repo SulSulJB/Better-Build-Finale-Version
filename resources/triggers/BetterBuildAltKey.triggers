@@ -1,0 +1,4 @@
+// Better Build: Alt alone, seen by the scene window first (the Alt tap of free placement).
+// The game's scene code then forwards it to the tool in use, as it does for userTools.triggers.
+#define StateAlt 0x02551012
+AltKey = StateAlt
